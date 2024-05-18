@@ -32,3 +32,7 @@
   - El sistema muestra una pantalla con el formulario a completar.
   - El usuario completa con los datos del servicio a ofrecer.
   - Al finalizar, el sistema muestra la publicación creada.
+
+# Diagrama Entidad Relacion
+
+![](https://github.com/angelodpadron/changas-doc/blob/master/entregas/Entrega%201/diagrama%20entidad%20relacion-%20entrega%201.png)
