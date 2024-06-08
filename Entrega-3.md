@@ -1,5 +1,6 @@
 # Casos de uso
 
+![](https://github.com/angelodpadron/changas-doc/blob/master/entregas/Entrega%203/casos%20de%20uso%20-%20entrega%203.drawio.png)
 
 ## Calificar changas
   - El usuario usuario hace click en 👥 (contrataciones).
@@ -20,3 +21,7 @@
   - El sistema actualiza la lista de consultas y notifica al proveedor de la publicación.
   - El usuario proveedor responde la pregunta.
   - El sistema actualiza el listado de consultas en la publicación.
+
+# Diagrama Entidad Relación
+
+![](https://github.com/angelodpadron/changas-doc/blob/master/entregas/Entrega%203/diagrama%20entidad%20relacion%20-%20entrega%203.png)
