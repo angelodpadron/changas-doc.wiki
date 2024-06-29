@@ -1,5 +1,7 @@
 # Casos de uso
 
+![](https://github.com/angelodpadron/changas-doc/blob/master/entregas/Entrega%204/casos%20de%20uso%20-%20entrega%204.drawio.png)
+
 ## Modificaciones
 
 ## Publicar changas
@@ -24,3 +26,13 @@
   - El sistema muestra pantalla de detalles de solicitud.
   - En los detalles, el sistema muestra una sección con fecha y hora de ultima modificación.
   - La misma se actualiza cuando el proveedor o el solicitante cambian su estado.
+
+## Calificar changas
+- Como _usuario_, quiero _ver imagenes de calificaciones de otros usuarios_, para _ver saber mejor la calidad del servicio ofrecido_.
+  - El usuario ingresa a una publicación desde la pagina principal.
+  - El sistema muestra pantalla de detalles de la publicación.
+  - En los detalles, el sistema muestra una sección de calificaciones de otros usuarios.
+  - Si alguna de las misma posee una imagen, el sistema muestra la misma debajo de la descripción de la calificación.
+
+# Diagrama Entidad Relación
+![](https://github.com/angelodpadron/changas-doc/blob/master/entregas/Entrega%204/diagrama%20entidad%20relacion-%20entrega%204.png)
